@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,1,1,PASS,Python validation script
+T02,Missing or empty input,Reject,Rejected,PASS,Python validation script
+T03,Constraint violation,Reject,Rejected,PASS,Python validation script

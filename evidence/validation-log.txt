@@ -1,0 +1,4 @@
+PASS: All 16 original records match the specified logic.
+PASS: T01 - Normal input
+PASS: T02 - Missing input rejected
+PASS: T03 - Invalid binary input rejected
