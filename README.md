@@ -1,5 +1,5 @@
-# SWYNEX VLSI Design Internship
-## Task 01 – Specify Logic
+﻿# SWYNEX VLSI Design Internship
+## Task 01 ΓÇô Specify Logic
 
 ### 1. Project Overview
 
