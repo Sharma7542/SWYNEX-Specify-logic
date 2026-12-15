@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"output_y = 1 for reset=0, enable=1, input_a=1, input_b=1 (practice row T08)",output_y = 1; matches supplied expected_output=1,PASS,RTL testbench vector T08; CSV validator checks all 16 records
+T02,Missing or empty input,Blank input_a must be rejected; simulation X input should propagate X when relevant,CSV validator reports input_a missing/not 0 or 1; RTL testbench observes X,PASS,validate_csv.py missing-field check; tb_controller.v unknown-input check
+T03,Constraint violation,A non-binary input such as input_a=2 must be rejected,CSV validator reports that input_a must be 0 or 1,PASS,validate_csv.py binary-field constraint check
