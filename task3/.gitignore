@@ -1,0 +1,4 @@
+*.out
+sim.out
+*.vcd
+__pycache__/

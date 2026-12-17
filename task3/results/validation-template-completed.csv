@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (source case T08),output_y = 1,output_y = 1,PASS,working-output.csv: T08; model output 1 matches supplied expected_output 1.
+T02,Missing or empty input (input_a omitted),Reject incomplete record; do not silently substitute a value,REJECTED by validation harness: missing required field input_a,PASS,validation-run.txt: MISSING_INPUT_REJECTED
+T03,Constraint violation (reset = 2),"Reject value outside binary domain {0,1}",REJECTED by validation harness: reset=2 is not binary,PASS,validation-run.txt: INVALID_BINARY_REJECTED
