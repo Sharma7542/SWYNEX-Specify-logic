@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,"Normal input: reset=0, enable=1, input_a=1, input_b=1",1,1,PASS,working-output.csv row T01; truth-table logic check
+T02,Missing input: input_b is blank,REJECT / no output,REJECTED; output not computed,PASS,validation-run.txt; missing-value guard
+T03,Constraint violation: input_a=2 (allowed range is 0 or 1),REJECT / no output,REJECTED; output not computed,PASS,validation-run.txt; binary-range guard
